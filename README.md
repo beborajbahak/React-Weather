@@ -1,26 +1,16 @@
-# React-Weather
+# React + Vite
 
-    It is a responsive weather application which waas built using React. It displays live weather information for different cities using the OpenWeatherMap API.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Features:
+Currently, two official plugins are available:
 
-- Live weather information
-- City Option: 5
-- Two temperature units: Celsius and Fahrenheit
-- Local Storage
-- Home, About and Contact pages
-- Responsive design
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Technologies Used:
+## React Compiler
 
-- React
-- React Router
-- Axios
-- OpenWeatherMap API
-- CSS
-- Vite
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Setup in VS Code:
+## Expanding the Oxlint configuration
 
-- npm install
-- npm run dev
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.

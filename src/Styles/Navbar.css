@@ -1,0 +1,38 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px;
+background:#e760a8;
+}
+
+
+.navbar h2{
+color:rgb(35, 34, 34);
+}
+
+
+.navbar div{
+display:flex;
+gap:22px;
+}
+
+
+.navbar a{
+text-decoration:none;
+color:rgb(22, 21, 21);
+font-weight:bold;
+}
+
+
+.navbar a.active{
+text-decoration:underline;
+}
+
+
+@media(max-width:600px){
+.navbar{
+flex-direction:column;
+gap:17px;
+}
+}

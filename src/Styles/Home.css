@@ -1,0 +1,31 @@
+.home {
+    padding: 35px;
+    text-align: center;
+}
+
+.controls {
+    margin: 25px 0;
+}
+
+select {
+    padding: 9px;
+    margin-left: 12px;
+}
+
+button {
+    padding: 11px 16px;
+    cursor: pointer;
+}
+
+.weather-card {
+    width: 320px;
+    margin: 25px auto;
+    padding: 22px;
+    border-radius: 12px;
+    background: #e779b0;
+    box-shadow: 0 0 10px rgba(241, 239, 239, 0.2);
+}
+
+.weather-card h2 {
+    margin-bottom: 12px;
+}
